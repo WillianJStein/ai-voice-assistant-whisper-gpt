@@ -1,0 +1,7 @@
+openai>=1.0.0
+gTTS
+git+https://github.com/openai/whisper.git
+sounddevice
+scipy
+numpy
+python-dotenv
