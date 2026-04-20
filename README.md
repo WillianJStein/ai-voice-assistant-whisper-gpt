@@ -9,18 +9,28 @@
 
 ## Overview
 
-This project implements a voice-based artificial intelligence assistant capable of understanding, processing, and responding to user input using speech technologies and large language models.
+A real-time AI voice assistant capable of understanding, processing and responding to user speech across multiple languages using Whisper, GPT and Text-to-Speech technologies.
 
 ---
 
 ## Architecture
 
 Audio Input  
-→ Speech-to-Text (Whisper)  
+→ Speech-to-Text (Whisper ASR)  
 → Language Detection  
-→ GPT Processing  
+→ LLM Processing (GPT)  
 → Text-to-Speech (gTTS)  
 → Audio Output  
+
+---
+
+## Key Highlights
+
+- End-to-end voice interaction pipeline  
+- Automatic language detection  
+- Prompt engineering for structured responses  
+- Multilingual support  
+- Simulation mode (no API required)  
 
 ---
 
@@ -28,9 +38,18 @@ Audio Input
 
 - Speech recognition using Whisper  
 - Automatic language detection  
-- Context-aware responses via prompt engineering  
-- Multilingual interaction  
+- Context-aware responses  
 - Text-to-speech audio generation  
+- Modular and extensible pipeline  
+
+---
+
+## Use Cases
+
+- AI voice assistants  
+- Accessibility tools  
+- Multilingual communication systems  
+- Conversational AI applications  
 
 ---
 
@@ -47,7 +66,7 @@ Audio Input
 ## How to Run
 
 1. Open the notebook in Google Colab  
-2. Insert your OpenAI API Key  
+2. Insert your OpenAI API Key (optional)  
 3. Run all cells  
 4. Allow microphone access  
 5. Speak your input  
@@ -80,7 +99,7 @@ https://www.linkedin.com/in/williansteinbach/
 
 ## Visão Geral
 
-Este projeto implementa um assistente de voz com inteligência artificial capaz de compreender, processar e responder comandos utilizando tecnologias de fala.
+Assistente de voz com inteligência artificial capaz de compreender, processar e responder comandos em múltiplos idiomas utilizando Whisper, GPT e TTS.
 
 ---
 
@@ -92,3 +111,15 @@ Este projeto implementa um assistente de voz com inteligência artificial capaz 
 → GPT  
 → gTTS  
 → Áudio  
+
+---
+
+## Destaques
+
+- Pipeline completo de voz  
+- Detecção automática de idioma  
+- Engenharia de prompt  
+- Suporte multilíngue  
+- Modo simulado  
+
+
